@@ -1,0 +1,92 @@
+# Node modules
+*/node_modules/
+.pnpm-store/
+.pnp.cjs
+.pnp.js
+
+# Build outputs
+/dist/
+/build/
+/.out/
+/.next/
+/.astro/
+/.vercel/
+/netlify/
+.vercel_build_output/
+
+# Dependency directories for various package managers
+/.turbo/
+.npm/
+.npmignore
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+.DS_Store
+Thumbs.db
+*.local
+*.log
+
+# Environment files (do NOT commit secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing
+/coverage/
+jest.config.js
+/coverage/*
+/.vitest/
+
+# TypeScript
+*.tsbuildinfo
+
+# Build artifacts & caches
+.cache/
+.cache-loader/
+.next/cache
+/.parcel-cache
+/.vite
+
+# Lockfiles you may want to keep — but ignore platform-specific ones if needed
+# (Do NOT uncomment unless you want to ignore them)
+/pnpm-lock.yaml
+# package-lock.json
+# yarn.lock
+
+# Misc
+*.tgz
+*.zip
+*.bak
+*.swp
+
+# Storybook
+/storybook-static/
+/node_modules/.cache/storybook
+
+# Docker
+docker-compose.override.yml
+.env.docker
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
